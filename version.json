@@ -1,11 +1,12 @@
 {
-  "version": "1.1.21",
-  "name": "Auto Browser v1.1.21",
+  "version": "1.1.22",
+  "name": "Auto Browser v1.1.22",
   "releaseDate": "2026-12-02",
   "channel": "stable",
   "commit": "57b03be",
-  "notes": "Auto Browser version 1.1.21 release.\n• Public GitHub Releases Channel (Boltsky/AUTO-BROWSER-RELEASES): Automatic token-free update discovery and direct installer downloads for all users while keeping source code private\n• App Launcher Auto-Update Prompt & Floating Update Bubble: Startup update prompt displays directly inside the Profile Chooser launcher and as an unoccluded floating bubble above WebContentsView\n• Accurate Multi-Source Update Checks & Diagnostics: Concurrently inspects GitHub Releases, Tags, raw version.json, and package.json cleanly",
+  "notes": "Auto Browser version 1.1.22 release.\n• Clean Human-Readable Auto Assist Summaries: Resolved internal DOM element refs into human labels, fixed fill_input args.text preview (no more \"Typing \\\"\\\" into field\" or raw \"ref_N\" dumps), and preserved genuine task completion confirmations\n• Public GitHub Releases Channel (Boltsky/AUTO-BROWSER-RELEASES): Automatic token-free update discovery and direct installer downloads for all users while keeping source code private\n• App Launcher Auto-Update Prompt & Floating Update Bubble: Startup update prompt displays directly inside the Profile Chooser launcher and as an unoccluded floating bubble above WebContentsView",
   "changelog": [
+    "Human-Readable Auto Assist Chat & Step Summaries: Resolves DOM ref_N IDs to real element labels, reads args.text in fill_input/type_text descriptions, masks sensitive fields, and preserves genuine AI completion confirmations",
     "Public GitHub Releases Channel (Boltsky/AUTO-BROWSER-RELEASES): Automatic token-free update checks and one-click installer downloads for all users while keeping source code private",
     "App Launcher Auto-Update Prompt: Profile Chooser startup launcher checks updates on launch and displays an interactive update prompt card (with collapsible notes, live progress, Restart & Install, and collapsible Update Ready pill)",
     "Unoccluded Main-Window Update Bubble: Added floating update-prompt window bubble via ToolbarBubbleManager so update prompts render cleanly above Chromium WebContentsView",
@@ -71,9 +72,9 @@
     "Comet/Chrome-parity window dragging across tab strip empty areas and unmaximize-on-drag",
     "Instant omnibox/URL bar auto-selection on click and focus for rapid URL replacement"
   ],
-  "downloadUrl": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/tag/v1.1.21",
+  "downloadUrl": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/tag/v1.1.22",
   "assets": {
-    "installer": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/download/v1.1.21/Auto.Browser.Setup.1.1.21.exe",
-    "portable": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/download/v1.1.21/Auto.Browser.1.1.21.exe"
+    "installer": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/download/v1.1.22/Auto.Browser.Setup.1.1.22.exe",
+    "portable": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/download/v1.1.22/Auto.Browser.1.1.22.exe"
   }
 }
