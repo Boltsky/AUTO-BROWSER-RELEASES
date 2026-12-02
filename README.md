@@ -2,7 +2,7 @@
 
 Official public binary releases and update manifest feed for **Auto Browser**.
 
-- Latest Version: **v1.1.22**
+- Latest Version: **v1.1.23**
 - Release Date: 2026-12-02
-- Installer: `Auto.Browser.Setup.1.1.22.exe`
-- Portable: `Auto.Browser.1.1.22.exe`
+- Installer: `Auto.Browser.Setup.1.1.23.exe`
+- Portable: `Auto.Browser.1.1.23.exe`
