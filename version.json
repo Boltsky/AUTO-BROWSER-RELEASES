@@ -1,11 +1,14 @@
 {
-  "version": "1.1.24",
-  "name": "Auto Browser v1.1.24",
+  "version": "1.1.25",
+  "name": "Auto Browser v1.1.25",
   "releaseDate": "2026-12-22",
   "channel": "stable",
-  "commit": "a988ff7",
-  "notes": "• Instant download start alert bubble & live toolbar progress ring\n• Docked Downloads Sidebar from toolbar button with quick folder/full-page access\n• High-contrast active tab distinction across Dark, Light, Blue, Cyber, and Aeris themes",
+  "commit": "c0aac2c",
+  "notes": "• Fixed duplicate multi-file downloads when AI Agent clicks download buttons\n• Added per-session download listener deduplication and download-started verification",
   "changelog": [
+    "Single-click download enforcement preventing AI Agent from re-clicking Download buttons or downloading duplicate files",
+    "Per-session will-download handler deduplication and non-double-firing fallback click dispatch",
+    "Instant download start alert bubble & live toolbar progress ring",
     "Live download start alert bubble (non-focus-stealing) with progress, speed, pause/cancel, and quick actions",
     "Live circular progress ring and unseen completion badge on toolbar Downloads button",
     "Right-docked Downloads Sidebar opened directly from toolbar Downloads icon and Ctrl+J",
@@ -79,9 +82,9 @@
     "Comet/Chrome-parity window dragging across tab strip empty areas and unmaximize-on-drag",
     "Instant omnibox/URL bar auto-selection on click and focus for rapid URL replacement"
   ],
-  "downloadUrl": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/tag/v1.1.24",
+  "downloadUrl": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/tag/v1.1.25",
   "assets": {
-    "installer": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/download/v1.1.24/Auto.Browser.Setup.1.1.24.exe",
-    "portable": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/download/v1.1.24/Auto.Browser.1.1.24.exe"
+    "installer": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/download/v1.1.25/Auto.Browser.Setup.1.1.25.exe",
+    "portable": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/download/v1.1.25/Auto.Browser.1.1.25.exe"
   }
 }
