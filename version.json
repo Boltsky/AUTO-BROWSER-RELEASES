@@ -1,13 +1,16 @@
 {
-  "version": "1.1.25",
-  "name": "Auto Browser v1.1.25",
-  "releaseDate": "2026-12-22",
+  "version": "1.1.26",
+  "name": "Auto Browser v1.1.26",
+  "releaseDate": "2026-12-26",
   "channel": "stable",
-  "commit": "c0aac2c",
-  "notes": "• Fixed duplicate multi-file downloads when AI Agent clicks download buttons\n• Added per-session download listener deduplication and download-started verification",
+  "commit": "4939f1d",
+  "notes": "• Fixed Windows \"choose app to open update\" prompt with strict .exe validation and PowerShell updater\n• Preserved per-user/custom install paths across silent updates and populated fallback release assets from version.json",
   "changelog": [
-    "Single-click download enforcement preventing AI Agent from re-clicking Download buttons or downloading duplicate files",
-    "Per-session will-download handler deduplication and non-double-firing fallback click dispatch",
+    "Guaranteed Windows PE .exe validation and isolated PowerShell updater script eliminating OpenWith prompts during updates",
+    "Preserved per-user (Programs\\Auto Browser), per-machine, portable, and custom install paths on automatic relaunch",
+    "Populated installer/portable download assets directly from version.json when GitHub REST API is rate-limited on fresh devices",
+    "Fixed duplicate multi-file downloads when AI Agent clicks download buttons",
+    "Added per-session download listener deduplication and download-started verification",
     "Instant download start alert bubble & live toolbar progress ring",
     "Live download start alert bubble (non-focus-stealing) with progress, speed, pause/cancel, and quick actions",
     "Live circular progress ring and unseen completion badge on toolbar Downloads button",
@@ -82,9 +85,9 @@
     "Comet/Chrome-parity window dragging across tab strip empty areas and unmaximize-on-drag",
     "Instant omnibox/URL bar auto-selection on click and focus for rapid URL replacement"
   ],
-  "downloadUrl": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/tag/v1.1.25",
+  "downloadUrl": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/tag/v1.1.26",
   "assets": {
-    "installer": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/download/v1.1.25/Auto.Browser.Setup.1.1.25.exe",
-    "portable": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/download/v1.1.25/Auto.Browser.1.1.25.exe"
+    "installer": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/download/v1.1.26/Auto.Browser.Setup.1.1.26.exe",
+    "portable": "https://github.com/Boltsky/AUTO-BROWSER-RELEASES/releases/download/v1.1.26/Auto.Browser.1.1.26.exe"
   }
 }
